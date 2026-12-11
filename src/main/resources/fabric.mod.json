@@ -1,0 +1,45 @@
+{
+    "schemaVersion": 1,
+    "id": "hush2",
+    "version": "${version}",
+    "name": "Hush 2",
+    "description": "The best and most complete vibrating mod for Minecraft out there",
+    "authors": [
+        "SubSoup"
+    ],
+    "contact": {
+        "homepage": "https://github.com/SubSoup/hush2",
+        "sources": "https://github.com/SubSoup/hush2",
+        "issues": "https://github.com/SubSoup/hush2/issues"
+    },
+    "license": "CC0-1.0",
+    "icon": "assets/hush2/icon.png",
+    "environment": "client",
+    "entrypoints": {
+        "main": [
+            "com.subsoup.hush2.Hush2"
+        ],
+        "client": [
+            "com.subsoup.hush2.client.Hush2Client"
+        ],
+        "modmenu": [
+            "com.subsoup.hush2.client.Hush2ModMenu"
+        ]
+    },
+    "mixins": [
+        "hush2.mixins.json",
+        {
+            "config": "hush2.client.mixins.json",
+            "environment": "client"
+        }
+    ],
+    "depends": {
+        "fabricloader": ">=0.20.1",
+        "minecraft": "~26.4",
+        "java": ">=25",
+        "fabric-api": "*"
+    },
+    "suggests": {
+        "modmenu": "*"
+    }
+}
